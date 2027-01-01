@@ -41,6 +41,7 @@ a{color:var(--sky-d);text-underline-offset:4px}
 .btn.line:hover{background:var(--sky-s)}
 .btn span[dir=ltr]{font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;font-weight:600;overflow-wrap:anywhere}
 .meta{margin:10px 0 0;color:var(--ink-2);font-size:15px;text-align:center}
+.auto{margin:10px 0 0;background:var(--sky-s);color:var(--sky-d);border-radius:12px;padding:8px 12px;font-size:15px;font-weight:600;text-align:center}
 .how{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
 .how summary{cursor:pointer;font-weight:600;font-size:16px;color:var(--sky-d);min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}
 .how summary::-webkit-details-marker{display:none}
